@@ -46,3 +46,7 @@ out/
 _site/
 *.css
 !petclinic.css
+
+# Local environment and macOS files
+.env
+.DS_Store
